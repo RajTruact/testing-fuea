@@ -1,0 +1,18 @@
+import { Clock5Icon } from "lucide-react";
+import React from "react";
+
+const EventHeader = () => {
+  return (
+    <div className="bg-white dark:bg-gray-800 rounded-lg shadow-md  p-6 mb-6 text-gray-900 dark:text-gray-100">
+      <div className="flex items-center justify-start">
+        <Clock5Icon className="w-8 h-8 text-brand-600  dark:text-brand-500  mr-2" />
+        <h1 className="sm:text-2xl text-lg font-bold">Event Time Management</h1>
+      </div>
+      <p className="text-sm mt-2 text-left sm:text-left text-gray-600 dark:text-gray-300 font-bold">
+        Choose from available time slots or create custom slots for your events
+      </p>
+    </div>
+  );
+};
+
+export default EventHeader;
